@@ -1,1 +1,6 @@
 .ipynb_checkpoints
+data/det_4098_v4.h5
+data/bkup
+plot_gas_background_check.ipynb
+run_with_dfly.py
+simdata.log
